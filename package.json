@@ -1,0 +1,15 @@
+{
+  "name": "band-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A website template for bands. Edit content.js, deploy anywhere.",
+  "scripts": {
+    "dev": "npx --yes serve@14 . -l 3000",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/build.mjs && npx --yes serve@14 dist -l 3000"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
