@@ -18,7 +18,7 @@ window.BAND = {
 
   /* ---------- Basics ---------- */
   name: "KROGH",
-  tagline: "Dansk ungdom.",
+  tagline: "Dansk, Ungt, Pop/Rock/Indie.",
   location: "Copenhagen, Denmark",
 
   // Used by Google and by link previews on Facebook, Messenger, Slack etc.
@@ -74,7 +74,7 @@ window.BAND = {
       type: "SINGLE",
       year: 2026,
       cover: "images/releases/release-vmd.jpg",
-      description: "Vis Mig Hovrdan Man Drømmer",
+      description: "Vis Mig Hvordan Man Drømmer",
       // Paste a Spotify, YouTube, Bandcamp, SoundCloud or Apple Music link to show a player.
       // Spotify example:  "https://open.spotify.com/album/YOUR_ALBUM_ID"
       // Bandcamp: use the "src" from Bandcamp's Share/Embed code (it contains EmbeddedPlayer).
@@ -164,7 +164,7 @@ window.BAND = {
       { name: "Sofus Kroghly", role: "Vocals", photo: "images/members/sofus.JPG" },
       { name: "Mathias Fehrend", role: "Guitar", photo: "images/members/mathias.JPG" },
       { name: "Jonathan Efland", role: "Drums", photo: "images/members/jonathan.JPG" },
-      { name: "Albert Fobian", role: "Bass", photo: "images/members/albert.JPG" },
+      { name: "Albert Fobian", role: "Bass", photo: "images/members/albert.jpg" },
     ],
   },
 
