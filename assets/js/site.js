@@ -458,7 +458,7 @@
         C.pressKit ? link(L.pressKit, C.pressKit, "button button--ghost") : null
       ),
       form,
-      has(B.social) ? h("div", { class: "follow" }, h("h3", { class: "subhead" }, L.follow), socialList("social--big")) : null
+      has(B.social) ? h("div", { id: "social", class: "follow" }, h("h3", { class: "subhead" }, L.follow), socialList("social--big")) : null
     ));
     return s;
   }
@@ -478,6 +478,28 @@
     catch (err) { console.error("Couldn't build a section of the page:", err); }
   });
   buildFooter();
+
+  // Keep same-page links reliable even though sections are rendered with JavaScript.
+  document.addEventListener("click", function (e) {
+    var anchor = e.target.closest('a[href^="#"]');
+    if (!anchor) return;
+    var id = anchor.getAttribute("href").slice(1);
+    var target = document.getElementById(id);
+    if (!target) return;
+    e.preventDefault();
+    setMenu(false);
+    if (history.pushState) history.pushState(null, "", "#" + id);
+    target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+  });
+
+  // Do not restore or inherit a social-section hash as the default page position.
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  if (location.hash === "#social") {
+    history.replaceState(null, "", location.pathname + location.search);
+  }
+  window.addEventListener("load", function () {
+    if (!location.hash) window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+  });
 
   var ul = document.getElementById("nav-links");
   navItems.forEach(function (n) { ul.appendChild(h("li", null, h("a", { href: "#" + n[0] }, n[1]))); });

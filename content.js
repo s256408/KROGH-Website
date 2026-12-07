@@ -17,19 +17,19 @@
 window.BAND = {
 
   /* ---------- Basics ---------- */
-  name: "Static Harbour",
-  tagline: "Loud, warm guitar music from Copenhagen.",
+  name: "KROGH",
+  tagline: "Dansk ungdom.",
   location: "Copenhagen, Denmark",
 
   // Used by Google and by link previews on Facebook, Messenger, Slack etc.
-  description: "Static Harbour is a four-piece indie rock band from Copenhagen. New album Low Tide Radio out now.",
+  description: "Vi er KROGH. Vores musik kombinerer funk & rocket guitar med stærke vokaler og en vanvttig rytmesektion.",
   // Your website's address once it's online (no slash at the end). Needed for link-preview images.
-  siteUrl: "https://www.example.com",
+  siteUrl: "https://www.KROGHMUSIC.com",
   // Image shown when someone shares your link. 1200x630 works best.
   shareImage: "images/hero.jpg",
 
   // Language/region for dates, e.g. "en-GB", "da-DK", "de-DE", "en-US".
-  locale: "en-GB",
+  locale: "da-DK",
 
 
   /* ---------- Look and feel ----------
@@ -41,7 +41,7 @@ window.BAND = {
      duotone: true prints photos in your two ink colors, like a gig poster.
               Gallery photos show their real colors when hovered or opened. */
   theme: {
-    preset: "midnight",
+    preset: "moss",
     duotone: true,
     colors: {
       background: "",
@@ -56,57 +56,80 @@ window.BAND = {
   /* ---------- Top of the page ---------- */
   hero: {
     image: "images/hero.jpg",
-    imageAlt: "Static Harbour on stage at Pumpehuset",
+    imageAlt: "KROGH skaber en fest!",
     buttons: [
-      { label: "Listen to Low Tide Radio", href: "#music" },
-      { label: "See tour dates", href: "#shows" },
+      { label: "Lyt til KROGH", href: "#music" },
+      { label: "Følg os på Sociale Medier", href: "#social" },
     ],
   },
 
 
   /* ---------- Music ---------- */
   music: {
-    heading: "Music",
+    heading: "Musik",
 
     // Your newest or most important release, shown big.
     featured: {
-      title: "Low Tide Radio",
-      type: "Album",
+      title: "Lyt til KROGH",
+      type: "SINGLE",
       year: 2026,
-      cover: "images/releases/release-1.jpg",
-      description: "Ten songs recorded live to tape over one cold week in a boathouse on Refshaleøen. Our loudest record, and our most honest one.",
+      cover: "images/releases/release-vmd.jpg",
+      description: "Vis Mig Hovrdan Man Drømmer",
       // Paste a Spotify, YouTube, Bandcamp, SoundCloud or Apple Music link to show a player.
       // Spotify example:  "https://open.spotify.com/album/YOUR_ALBUM_ID"
       // Bandcamp: use the "src" from Bandcamp's Share/Embed code (it contains EmbeddedPlayer).
       embed: "",
       links: [
-        { label: "Spotify", url: "https://open.spotify.com/" },
-        { label: "Apple Music", url: "https://music.apple.com/" },
-        { label: "Bandcamp", url: "https://bandcamp.com/" },
-        { label: "Buy vinyl", url: "https://bandcamp.com/" },
+        { label: "Spotify", url: "https://open.spotify.com/track/5WzPMsYRTT7szbJGHxk6jS?si=d962e4cbbd6c4e77" },
+        { label: "Apple Music", url: "https://music.apple.com/dk/album/vis-mig-hvordan-man-dr%C3%B8mmer-single/6824456198?l=da" },
+        { label: "YouTube", url: "https://youtu.be/lF4UMpjSMD0?si=WYgq7By_kpmd2J8j"},
       ],
     },
 
     // Older releases. Newest first.
     releases: [
       {
-        title: "Breakwater",
-        type: "Single",
-        year: 2025,
-        cover: "images/releases/release-2.jpg",
+        title: "Silhouette of Love",
+        type: "EP",
+        year: 2026,
+        cover: "images/releases/release-sol.JPEG",
         links: [
-          { label: "Spotify", url: "https://open.spotify.com/" },
-          { label: "Bandcamp", url: "https://bandcamp.com/" },
+          { label: "Spotify", url: "https://open.spotify.com/album/5kpAPDF2Y2I23qx3srMduz?si=uZua6DonTCS3UvgUL6a4IA" },
+          { label: "Apple Music", url: "https://music.apple.com/dk/album/silhouette-of-love-ep/1889451167?l=da" },
+          { label: "YouTube", url: "https://youtube.com/playlist?list=OLAK5uy_kvGsyK3qR_KF2pYh-BMF3gGEkpAzOVac4&si=USsGhAbebjh-zBkE"},
         ],
       },
       {
-        title: "Small Hours",
-        type: "EP",
-        year: 2023,
-        cover: "images/releases/release-3.jpg",
+        title: "Got to Have You",
+        type: "Single",
+        year: 2025,
+        cover: "images/releases/release-ghy.png",
         links: [
-          { label: "Spotify", url: "https://open.spotify.com/" },
-          { label: "Bandcamp", url: "https://bandcamp.com/" },
+          { label: "Spotify", url: "https://open.spotify.com/album/5OrccJ5NKt8wkQ1tf6fsEq?si=bEf13hsYR36WM48fufNT2A" },
+          { label: "Apple Music", url: "https://music.apple.com/dk/album/got-to-have-you/1839439569?i=1839439576&l=da" },
+          { label: "YouTube", url: "https://youtu.be/wDbN-n1Riy4?si=2i--HFwL4u9shEXi"},
+        ],
+      },
+      {
+        title: "Pullin' Me Down",
+        type: "Single",
+        year: 2025,
+        cover: "images/releases/release-pmd.png",
+        links: [
+          { label: "Spotify", url: "https://open.spotify.com/album/7mQe8JVjb6dTzMaYUsqlSa?si=eRraOKsMQ6CIcWeW_I3gEA" },
+          { label: "Apple Music", url: "https://music.apple.com/dk/album/pullin-me-down/1827918650?i=1827918654&l=da" },
+          { label: "YouTube", url: "https://youtu.be/bD-k702GN-s?si=PlmnAvyUHETvC1yO"},
+        ],
+      },
+      {
+        title: "It Didn't Matter",
+        type: "Single",
+        year: 2025,
+        cover: "images/releases/release-idm.png",
+        links: [
+          { label: "Spotify", url: "https://open.spotify.com/track/06gZQRRZHIrornNc2kYREE?si=8d4596c77fd748e7" },
+          { label: "Apple Music", url: "https://music.apple.com/dk/album/it-didnt-matter-single/1818309897?l=da" },
+          { label: "YouTube", url: "https://youtube.com/playlist?list=OLAK5uy_lVg2_QF7ZXJ06GA-lnMAg7MTgTmZVRhN8&si=RtjlcOAWGqMUxRTK"},
         ],
       },
     ],
@@ -115,60 +138,40 @@ window.BAND = {
     // https://www.youtube.com/watch?v=THIS_PART  -> youtube: "THIS_PART"
     // "thumbnail" is optional; YouTube's own thumbnail is used if you leave it out.
     videos: [
-      { title: "Breakwater (official video)", youtube: "YOUR_VIDEO_ID", thumbnail: "images/video-1.jpg" },
-      { title: "Live at Pumpehuset, full set", youtube: "YOUR_VIDEO_ID", thumbnail: "images/video-2.jpg" },
-    ],
-  },
-
-
-  /* ---------- Shows ----------
-     Dates as "YYYY-MM-DD". Shows are sorted automatically and move to
-     "Past shows" the day after they happen. */
-  shows: {
-    heading: "Shows",
-    showPast: true,
-    emptyText: "No shows announced right now. Follow us on Instagram to hear about new dates first.",
-    list: [
-      { date: "2027-01-23", city: "Aarhus", venue: "Radar", tickets: "https://example.com/tickets" },
-      { date: "2027-02-06", city: "Copenhagen", venue: "Pumpehuset", tickets: "https://example.com/tickets", soldOut: true },
-      { date: "2027-02-13", city: "Malmö", venue: "Plan B", tickets: "https://example.com/tickets", note: "with Northern Wires" },
-      { date: "2027-03-05", city: "Berlin", venue: "Badehaus", tickets: "https://example.com/tickets" },
-      { date: "2027-03-06", city: "Hamburg", venue: "Molotow", tickets: "https://example.com/tickets" },
-      { date: "2026-08-15", city: "Copenhagen", venue: "Haven Festival" },
-      { date: "2026-06-21", city: "Odense", venue: "Posten" },
+      { title: "Out of That Town (Official Music Video)", youtube: "ltB3BD69n1OvYlN8", thumbnail: "images/video-1.png" },
     ],
   },
 
 
   /* ---------- About / history ---------- */
   about: {
-    heading: "About us",
+    heading: "Om KROGH",
     paragraphs: [
-      "Static Harbour started in 2017 in a rehearsal room under a bike shop in Nørrebro. Ida and Jonas had played in school bands together; Malte answered a note on the noticeboard at Sound Station, and Sofie joined a year later after filling in for a single gig and never leaving.",
-      "The band built its sound on small stages across Denmark: long, loud songs with big choruses and quiet middles. The first EP, *Small Hours*, was recorded in a weekend and sold out its vinyl run at the release show.",
-      "In 2026 the band released its debut album, **Low Tide Radio**, recorded live to tape with producer Karen Holm. The record took them on their first European tour.",
+      "KROGH stiftedes i 2022 i Sofus kælder, hvor vi sang gennem guitarforstærkere og spillede covernumre af alle vores idoler. Sofus og Mathias havde allerede spillet musik sammen i flere år, og tænkte derfor om de ikke nok skulle udvide bandet. Jonathan fra gymnasiet sprang på med det samme, og Albert blev indlemmet et år senere fordi der manglede en bassist inden én koncert. Fra den første dag vidste vi Albert var den helt rigtige.",
+      "Bandets erfaring er bygget på små scener i og omkring København: barer, koncerter, foreninger, private begivenheder m.m. Vores første sang, *It Didn't Matter*, mastereret af **Flemming Razz Rasmussen** slog alle vores forventninger og havde ramt +1000 afsplininger inden for 2 dage. Sidenhen har vi udgivet flere singler og en EP, og udvidet vores repertoire med flere originale sange. Vi har spillet mange koncerter efterhånden, og herfra fået en masse erfaring med livemusik, og hvordan man skaber en festlig stemning. Vi elsker at interagere med publikum og skabe en unik oplevelse hver gang.",
+      "I 2026 udgav vi vores første danske hit, **Vis Mig Hvordan Man Drømmer**, optaget i et skur uden mikrfoner til trommer of lydisolering. Sangen har derfor fået sin helt egen vibe efter at være blevet mixet af Noah Engberg & Daniel Joy.",
     ],
     // Milestones, oldest first. Leave the list empty [] to hide it.
     timeline: [
-      { year: "2017", text: "Band forms in Nørrebro. First gig at Mayhem." },
-      { year: "2019", text: "Wins a regional band competition." },
-      { year: "2023", text: "Debut EP Small Hours." },
-      { year: "2025", text: "Signs with Harbour Lights Records." },
-      { year: "2026", text: "Debut album Low Tide Radio and first European tour." },
+      { year: "2022", text: "KROGH stiftes i Sofus kælder." },
+      { year: "2023", text: "Første koncert i Ganløse." },
+      { year: "2025", text: "Debut single It Didn't Matter." },
+      { year: "2026", text: "Første EP - Silhouette of Love." },
+      { year: "2026", text: "Dansk sang - Vis Mig Hvordan Man Drømmer." },
+      { year: "2028", text: "Åbner Orange Scene." },
     ],
     members: [
-      { name: "Ida Larsen", role: "Vocals, guitar", photo: "images/members/member-1.jpg" },
-      { name: "Jonas Holt", role: "Guitar, synths", photo: "images/members/member-2.jpg" },
-      { name: "Malte Berg", role: "Bass", photo: "images/members/member-3.jpg" },
-      { name: "Sofie Dahl", role: "Drums", photo: "images/members/member-4.jpg" },
+      { name: "Sofus Kroghly", role: "Vocals", photo: "images/members/sofus.JPG" },
+      { name: "Mathias Fehrend", role: "Guitar", photo: "images/members/mathias.JPG" },
+      { name: "Jonathan Efland", role: "Drums", photo: "images/members/jonathan.JPG" },
+      { name: "Albert Fobian", role: "Bass", photo: "images/members/albert.JPG" },
     ],
   },
 
 
   /* ---------- Press quotes (optional) ---------- */
   press: [
-    { quote: "A band that sounds like it means every note.", source: "Music Magazine" },
-    { quote: "The most exciting live act in Copenhagen right now.", source: "City Newspaper" },
+    { quote: "De åbner orange scene om 1,5 år.", source: "Katrine" },
   ],
 
 
@@ -176,29 +179,27 @@ window.BAND = {
      Any size works; the layout adjusts. Keep files under ~500 KB each
      so the page loads fast (export at around 1600 px wide). */
   gallery: {
-    heading: "Photos",
+    heading: "Fotos",
     images: [
-      { src: "images/gallery/01.jpg", alt: "The band on a red-lit stage", caption: "Pumpehuset, Copenhagen. Photo: Name Surname" },
-      { src: "images/gallery/02.jpg", alt: "Portrait of Ida", caption: "Ida before soundcheck" },
-      { src: "images/gallery/03.jpg", alt: "Blue stage lights over the crowd", caption: "Radar, Aarhus" },
-      { src: "images/gallery/04.jpg", alt: "Stage lights out of focus", caption: "" },
-      { src: "images/gallery/05.jpg", alt: "Spotlight on the stage", caption: "Haven Festival 2026" },
-      { src: "images/gallery/06.jpg", alt: "Crowd with hands in the air", caption: "Release show for Low Tide Radio" },
-      { src: "images/gallery/07.jpg", alt: "Portrait of Jonas", caption: "" },
-      { src: "images/gallery/08.jpg", alt: "Crowd under purple lights", caption: "Plan B, Malmö" },
-      { src: "images/gallery/09.jpg", alt: "A single spotlight", caption: "" },
+      { src: "images/gallery/01.JPEG", alt: "", caption: "KROGH efter koncert" },
+      { src: "images/gallery/02.JPG", alt: "", caption: "It Didn't Matter for tredje gang..." },
+      { src: "images/gallery/03.JPEG", alt: "", caption: "BTS fra musikvideo" },
+      { src: "images/gallery/04.JPEG", alt: "", caption: "Kræmmermarked fra Ganløse" },
+      { src: "images/gallery/05.JPEG", alt: "", caption: "" },
+      { src: "images/gallery/06.JPEG", alt: "", caption: "" },
+      { src: "images/gallery/07.JPG", alt: "", caption: "" },
+      { src: "images/gallery/08.JPEG", alt: "", caption: "" },
+      { src: "images/gallery/09.JPEG", alt: "", caption: "" },
     ],
   },
 
 
   /* ---------- Contact ---------- */
   contact: {
-    heading: "Contact",
-    intro: "For bookings, press and everything else, write to the right person below and we'll get back to you within a few days.",
+    heading: "Kontakt",
+    intro: "For Booking, kontakt el.lign, vær sød at kontakt os via. E-mail eller telefon, og vi vender tilbage hurtigst muligt.",
     people: [
-      { label: "Booking", name: "Anna Friis, North Booking", email: "booking@example.com", phone: "+45 12 34 56 78" },
-      { label: "Press", name: "Mads Kjær", email: "press@example.com" },
-      { label: "Everything else", email: "hello@example.com" },
+      { label: "Kontakt", name: "KROGH", email: "kroghmusic1@gmail.com", phone: "+45 20 13 78 52" },
     ],
     // Link to a press kit (PDF, Google Drive folder, Dropbox...). Leave "" to hide.
     pressKit: "",
@@ -212,11 +213,11 @@ window.BAND = {
   /* ---------- Social links ----------
      Shown in the contact section and the footer. Add or remove as you like. */
   social: [
-    { label: "Instagram", url: "https://instagram.com/" },
-    { label: "TikTok", url: "https://tiktok.com/" },
-    { label: "YouTube", url: "https://youtube.com/" },
-    { label: "Spotify", url: "https://open.spotify.com/" },
+    { label: "Instagram", url: "https://www.instagram.com/kroghmusic?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==" },
+    { label: "TikTok", url: "https://www.tiktok.com/@krogh.music?is_from_webapp=1&sender_device=pc" },
     { label: "Facebook", url: "https://facebook.com/" },
+    { label: "Spotify", url: "https://open.spotify.com/track/5WzPMsYRTT7szbJGHxk6jS?si=d962e4cbbd6c4e77" },
+    { label: "Apple Music", url: "https://music.apple.com/dk/album/vis-mig-hvordan-man-dr%C3%B8mmer-single/6824456198?l=da" },
   ],
 
 
@@ -224,19 +225,19 @@ window.BAND = {
      Translate these if your site is in another language. */
   labels: {
     menu: "Menu",
-    close: "Close",
-    listen: "Listen",
-    tickets: "Tickets",
-    soldOut: "Sold out",
-    pastShows: "Past shows",
+    close: "Luk",
+    listen: "Lyt",
+    tickets: "Billetter",
+    soldOut: "Udsolgt",
+    pastShows: "Tidligere shows",
     upcoming: "Upcoming",
-    discography: "Earlier releases",
-    videos: "Videos",
-    playVideo: "Play video",
-    timeline: "Timeline",
-    members: "The band",
+    discography: "Tidligere udgivelser",
+    videos: "Videoer",
+    playVideo: "Afspil video",
+    timeline: "Tidslinje",
+    members: "Medlemmer",
     pressKit: "Download press kit",
-    follow: "Follow us",
+    follow: "Følg os",
     formName: "Your name",
     formEmail: "Your email",
     formMessage: "Message",
@@ -244,6 +245,6 @@ window.BAND = {
     formSending: "Sending…",
     formSent: "Message sent. We'll get back to you soon.",
     formError: "Your message couldn't be sent. Please email us directly instead.",
-    backToTop: "Back to top",
+    backToTop: "Tilbage til toppen",
   },
 };
