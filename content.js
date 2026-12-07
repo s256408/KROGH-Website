@@ -19,7 +19,7 @@ window.BAND = {
   /* ---------- Basics ---------- */
   name: "KROGH",
   tagline: "Dansk, Ungt, Pop/Rock/Indie.",
-  location: "Copenhagen, Denmark",
+  location: "København, Danmark",
 
   // Used by Google and by link previews on Facebook, Messenger, Slack etc.
   description: "Vi er KROGH. Vores musik kombinerer funk & rocket guitar med stærke vokaler og en vanvttig rytmesektion.",
