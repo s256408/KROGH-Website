@@ -215,7 +215,7 @@ window.BAND = {
   social: [
     { label: "Instagram", url: "https://www.instagram.com/kroghmusic?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==" },
     { label: "TikTok", url: "https://www.tiktok.com/@krogh.music?is_from_webapp=1&sender_device=pc" },
-    { label: "Facebook", url: "https://facebook.com/" },
+    { label: "Facebook", url: "https://www.facebook.com/kroghmusic1" },
     { label: "Spotify", url: "https://open.spotify.com/track/5WzPMsYRTT7szbJGHxk6jS?si=d962e4cbbd6c4e77" },
     { label: "Apple Music", url: "https://music.apple.com/dk/album/vis-mig-hvordan-man-dr%C3%B8mmer-single/6824456198?l=da" },
   ],
